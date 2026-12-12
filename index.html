@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Urban Plate | Restaurant</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>THE URBAN PLATE</h1>
+        <p style="color: #c58b45;">Where Every Bite Tells a Story</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to The Urban Plate</h2>
+            <p>Experience delicious food, unforgettable flavours and wonderful moments.</p>
+            <button id="specialButton">Discover Our Special</button>
+            <p id="specialMessage"></p>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>At The Urban Plate, we believe that great food brings people together.
+                Our restaurant offers delicious meals made with fresh ingredients
+                and a passion for quality.</p>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+
+            <div class="menu-container">
+
+            <div class="food-card">
+                <img src="assets/images/burger.jpg" alt="Classic Burger">
+                <h3>Classic Burger</h3>
+                <p>Fresh and delicious burger with special sauce.</p>
+                <p>Rs. 650</p>
+            </div>
+            
+            <div class="food-card">
+                <img src="assets/images/pizza.jpg" alt="Italian Pizza">
+                <h3>Italian Pizza</h3>
+                <p>Cheesy pizza topped with fresh ingredients.</p>
+                <p>Rs. 1200</p>
+            </div>
+            
+            <div class="food-card">
+                <img src="assets/images/pasta.jpg" alt="Creamy Pasta">
+                <h3>Creamy Pasta</h3>
+                <p>Delicious pasta with creamy white sauce.</p>
+                <p>Rs. 850</p>
+            </div>
+
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <textarea id="message" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+            <p>Email: info@theurbanplate.com</p>
+            <p>Location: Karachi, Pakistan</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Urban Plate. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
