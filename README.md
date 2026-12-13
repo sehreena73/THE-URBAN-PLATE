@@ -49,6 +49,7 @@ Setup Instructions
 Live Demo
 
 The live website link will be added after GitHub Pages deployment.
+https://sehreena73.github.io/THE-URBAN-PLATE/
 
 Project Category
 
